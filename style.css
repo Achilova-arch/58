@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+:root {
+    --oq: white;
+    --qora: black;
+    --purple: #6c63ff;
+}
+
+.qoravoy {
+    --oq: black;
+    --qora: white;
+    --purple: #6c63ff;
+}
+
+body {
+    background-color: var(--oq);
+    padding: 50px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: var(--qora);
+}
+
+input {
+    width: 350px;
+    height: 45px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #6c63ff;
+}
+
+#btn {
+    font-size: 18px;
+    text-transform: uppercase;
+    background-color: #6c63ff;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: none;
+}
+
+#dark-btn {
+    font-size: 18px;
+    text-transform: uppercase;
+    background-color: #6c63ff;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: none;
+}
+
+#sun {
+    display: none;
+}
+
+.check {
+    width: 20px;
+    height: 20px;
+    background-color: #6c63ff;
+}
+
+ul {
+    width: 650px;
+    list-style: none;
+    margin: 30px auto;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0px;
+    border-bottom: 2px solid #6c63ff;
+}
+
+li div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+li div button {
+    color: #6c63ff;
+    background-color: inherit;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.li h2 {
+    color: var(--qora);
+}
